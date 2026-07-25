@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Panelio</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-theme="dark">
+
+  <div class="statusbar">
+    <div class="statusbar-inner">
+      <div class="status-left">
+        <span class="dot"></span>
+        <span class="status-item">وضعیت: <b>در دسترس برای همکاری</b></span>
+        <span class="status-item hide-mobile">آپ‌تایم: <b class="mono" id="uptime">00:00:00</b></span>
+      </div>
+      <div class="status-right">
+        <span class="status-item hide-mobile" id="clock">--:--:--</span>
+        <button class="theme-toggle" id="themeBtn" aria-label="تغییر تم">
+          <span id="themeIcon">☾</span> <span id="themeLabel">دارک</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <nav class="wrap">
+    <div class="brand">سهیل <span class="chip">SOHE20</span></div>
+    <div class="navlinks">
+      <a href="#stack">استک</a>
+      <a href="#projects">پروژه‌ها</a>
+      <a href="#about">درباره من</a>
+      <a href="#contact">تماس</a>
+    </div>
+  </nav>
+
+  <header class="hero wrap">
+    <div class="eyebrow">در حال ساخت و اجرا</div>
+    <h1 class="title">توسعه‌دهنده فول‌استک<br><span class="accent">که سیستم می‌سازه، نه فقط صفحه.</span></h1>
+    <p class="lede">دانشجوی مهندسی نرم‌افزار هستم و بک‌اند و فرانت‌اند رو با هم می‌سازم؛ از داشبورد و پنل مدیریتی گرفته تا فروشگاه و پورتال دانشجویی. این صفحه، خودشم یه دموئه — پایین رو ببین.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#projects">مشاهده پروژه‌ها ↓</a>
+      <a class="btn btn-ghost" href="https://github.com/Sohe20" target="_blank" rel="noopener">گیت‌هاب من ↗</a>
+    </div>
+
+    <div class="term">
+      <div class="term-bar">
+        <span class="term-dot"></span><span class="term-dot"></span><span class="term-dot"></span>
+        <span style="margin-inline-start:8px;">stack.json</span>
+      </div>
+      <div class="term-body">
+        <div class="line"><span class="key">"backend"</span>: [<span class="str">"NestJS"</span>, <span class="str">"Django REST Framework"</span>],</div>
+        <div class="line"><span class="key">"database"</span>: [<span class="str">"PostgreSQL"</span>, <span class="str">"MySQL"</span>, <span class="str">"TypeORM"</span>],</div>
+        <div class="line"><span class="key">"frontend"</span>: [<span class="str">"HTML/CSS/JS"</span>, <span class="str">"React"</span>],</div>
+        <div class="line"><span class="key">"tools"</span>: [<span class="str">"Git"</span>, <span class="str">"Railway"</span>, <span class="str">"GitHub Pages"</span>, <span class="str">"Laragon"</span>],</div>
+        <div class="line comment">// همیشه یه چیزی در حال دیباگ‌شدنه<span class="caret"></span></div>
+      </div>
+    </div>
+  </header>
+
+  <section id="stack">
+    <div class="wrap">
+      <div class="section-head">
+        <h2><span class="section-num">01 /</span> استک فنی</h2>
+        <div class="section-sub">ابزارهایی که واقعاً باهاشون کار می‌کنم — نه یه لیست تزئینی.</div>
+      </div>
+      <div class="stack-grid">
+        <span class="stack-pill core"><span class="lvl"></span>NestJS</span>
+        <span class="stack-pill core"><span class="lvl"></span>TypeScript</span>
+        <span class="stack-pill core"><span class="lvl"></span>Django REST Framework</span>
+        <span class="stack-pill core"><span class="lvl"></span>PostgreSQL</span>
+        <span class="stack-pill"><span class="lvl"></span>MySQL</span>
+        <span class="stack-pill"><span class="lvl"></span>TypeORM</span>
+        <span class="stack-pill"><span class="lvl"></span>JavaScript (Vanilla)</span>
+        <span class="stack-pill"><span class="lvl"></span>React</span>
+        <span class="stack-pill"><span class="lvl"></span>HTML / CSS</span>
+        <span class="stack-pill"><span class="lvl"></span>Git & GitHub</span>
+        <span class="stack-pill"><span class="lvl"></span>Railway</span>
+        <span class="stack-pill"><span class="lvl"></span>Laragon</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <div class="section-head">
+        <h2><span class="section-num">02 /</span> پروژه‌ها</h2>
+        <div class="section-sub">هر کارت یعنی یه سرویس واقعی — لینک دمو و ریپازیتوری رو بزن.</div>
+      </div>
+
+      <div class="services" id="serviceList"></div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <h2><span class="section-num">03 /</span> درباره من</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>دانشجوی نرم‌افزار هستم و بیشتر وقتم صرف ساختن سیستم‌های کامل می‌شه: از طراحی مدل دیتابیس و API تا رابط کاربری‌ای که واقعاً باهاش کار کنی. علاقه‌ی اصلیم پنل‌های مدیریتی، داشبورد و سیستم‌هاییه که چند نقش و چند وضعیت دارن.</p>
+          <p>در کنار درس روی چند پروژه‌ی شخصی هم‌زمان کار می‌کنم و بیشتر یاد گرفته‌هام از همون‌جا میاد — دیباگ کردن یه ارور واقعی، بیشتر از خوندن ده تا مقاله یاد میده.</p>
+        </div>
+        <div class="log">
+          <div class="log-title">RECENT_ACTIVITY.log</div>
+          <div class="log-item"><span class="lvl"></span><span>رفع باگ‌های <b>TypeORM</b> و کوئری‌بیلدر در پروژه‌ی مدیریت وظایف</span></div>
+          <div class="log-item"><span class="lvl"></span><span>ساخت اپ آب‌وهوا با <b>Open-Meteo</b> و پشتیبانی نام شهرهای فارسی</span></div>
+          <div class="log-item"><span class="lvl"></span><span>پیاده‌سازی ۲۱ صفحه‌ی فرانت‌اند در پورتال دانشجویی <b>آموزشیار</b></span></div>
+          <div class="log-item"><span class="lvl"></span><span>دیپلوی بک‌اند روی <b>Railway</b> و فرانت روی <b>GitHub Pages</b></span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact">
+    <div class="wrap">
+      <div class="contact-card">
+        <h2>بریم یه چیزی بسازیم</h2>
+        <p>برای همکاری، پروژه یا فقط یه سوال فنی — راه ارتباطی رو انتخاب کن.</p>
+        <div class="contact-links">
+          <a class="btn btn-primary" href="https://github.com/Sohe20" target="_blank" rel="noopener">گیت‌هاب ↗</a>
+          <a class="btn btn-ghost" href="https://mail.google.com/mail/?view=cm&fs=1&to=aliasgharysoheil02@gmail.com" target="_blank" rel="noopener">ایمیل ✉</a>
+        </div>
+      </div>
+      <div class="foot-note">© <span id="year"></span> سهیل — ساخته‌شده با HTML / CSS / JS خالص</div>
+    </div>
+  </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
